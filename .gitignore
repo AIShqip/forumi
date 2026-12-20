@@ -1,0 +1,19 @@
+# Varësitë
+node_modules/
+
+# Ndërtimi
+dist/
+.angular/
+
+# Konfigurimet sensitive — mos commitohen kurrë!
+.env
+*.env
+!.env.example
+
+# Logjet
+*.log
+npm-debug.log*
+
+# Sistemi
+.DS_Store
+Thumbs.db
